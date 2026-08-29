@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+*.egg
+
+# Data and datasets
+data/processed/
+data/Normal/
+data/Violent/
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Model artifacts
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.weights.h5
+
+# Output files
+output.txt
+output_predict.txt
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
